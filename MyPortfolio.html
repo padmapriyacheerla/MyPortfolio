@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <title>My Portfolio</title>
+  <style>
+    header {
+      background-color: rgb(161, 196, 196);
+    }
+    header a:hover {
+      background-color: coral;
+      border-radius: 2px;
+      color:azure !important;
+    
+    }
+    .skills-text{
+      text-align: left;
+       color:cadetblue;
+        font-size: 70px;
+        margin:0px;
+    }
+    main { background-color: rgb(9, 117, 117); }
+    .main2 { background-color: rgb(15, 90, 90); }
+    .main3 { background-color: rgb(9, 117, 117); }
+    .main4 { background-color: rgb(15, 90, 90); }
+    .main5 { background-color: rgb(9, 117, 117); }
+    .about-box, .skill-box, .project-box {
+      background-color: cadetblue;
+      border-radius: 10px;
+      padding: 20px;
+      cursor: pointer;
+      transition: all 0.3s ease-in-out;
+    }
+    .about-box:hover, .skill-box:hover, .project-box:hover {
+      box-shadow: 1px 1px 50px rgb(7, 20, 20);
+    }
+    .about-photo img {
+      width: 250px;
+      height: 250px;
+      border-radius: 50%;
+    }
+    .about-box img, .skill-box img {
+      width: 50px;
+      height: 50px;
+    }
+     .project-box {
+    background-color: cadetblue;
+    border-radius: 10px;
+    padding: 10px;
+    min-height: 520px;
+    display: flex;
+    flex-direction:column;
+    justify-content: space-evenly;
+    align-items: center;
+  }
+  .project-box img {
+    width:200px;
+    height: auto;
+    object-fit: cover;
+    margin: 0 auto 15px auto;
+    display: block;
+    border-radius: 10px;
+  }
+  .form-card {
+    background-color: dimgray;
+    border-radius: 10px;
+    padding: 20px;
+  }
+  #send-button {
+    border: none;
+    background-color: rgb(67, 5, 5);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+  }
+    
+     .contact-card {
+    background-color: antiquewhite;
+    border-radius: 10px;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+  }
+  .contact-card img {
+    width: 30px;
+    height: 30px;
+  }
+  html {
+  scroll-behavior: smooth;
+}
+    .form-card {
+      background-color: dimgray;
+      border-radius: 10px;
+      padding: 20px;
+    }
+    #send-button {
+      border: none;
+      background-color: rgb(67, 5, 5);
+      color: white;
+      padding: 10px 20px;
+      border-radius: 5px;
+    }
+  ol{
+    list-style-type: disc;
+  }
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<header class="d-flex justify-content-between align-items-center p-3 flex-wrap">
+  <div class="fw-bold text-white">Portfolio</div>
+  <ul class="nav">
+    <li class="nav-item"><a class="nav-link text-dark" href="#Home">Home</a></li>
+    <li class="nav-item"><a class="nav-link text-dark" href="#About">About</a></li>
+    <li class="nav-item"><a class="nav-link text-dark" href="#Skills">Skills</a></li>
+    <li class="nav-item"><a class="nav-link text-dark" href="#Projects">Projects</a></li>
+    <li class="nav-item"><a class="nav-link text-dark" href="#Contact">Contact</a></li>
+  </ul>
+  <div class="fw-bold text-white">Download CV</div>
+</header>
+
+<!-- Home Section -->
+<main id="Home" class="py-5">
+  <div class="container text-white">
+    <div class="row align-items-center">
+      <div class="col-md-6">
+        <h2 style="color:cadetblue;">Hello <img src="images/hello.png" class="img-fluid" width="30" height="30" alt="Hello Icon">,</h2>
+        <h1>I'm Padma Priya,</h1>
+        <h2 style="color:cadetblue;">Full Stack Developer</h2>
+        <p>As an ECE graduate,I am Passionate about transforming ideas into digital solutions that are intelligent,efficient,and user-friendly.My goal is to develop applications that have a tangible effect via their functionality and design.</p>
+      </div>
+      <div class="col-md-6 text-center about-photo">
+      </div>
+    </div>
+  </div>
+</main>
+
+<!-- About Section -->
+<section class="main2 py-5" id="About">
+  <div class="container text-center text-white">
+    <h1>A Bit About Me</h1>
+    <p>I'm an ambition Electronics and communicaton Engineering graduate with a strong foundation in Software Engineering and a passion for crafting seamless.user-focused digital experiences.Skills in Java,SQL,HTML,CSS,and modern frontend frameworks, I enjoy transforming concepts and ideas into elegant,functional,and efficient applications. I take pride in writing clean,and maintainable code wile designing interfaces that offer intuitive and engaging user experience.</p>
+    <p>I am eager to contribute to a forward-thinking tech team,applying my expertise to solve impactfull challenges  and continuesly grow as a versatile developer capable of handling both frontend and backend tasks.</p>
+    <div class="row mt-4 g-4">
+      <div class="col-md-4">
+        <div class="about-box">
+          <img src="images/team-collobration.webp" class="img-fluid" alt="Team Collaboration">
+          <h5>Team Collobration</h5>
+          <p>Thrives in teamwork,turning collective ideas into impactful results.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="about-box">
+          <img  src="images/critical-thinker.png" class="img-fluid" alt="Critical Thinker">
+          <h5>Critical Thinker</h5>
+          <p>Analyzes challenges and develops smart,effective solutions.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="about-box">
+          <img src="images/repeat-button.png" class="img-fluid" alt="Adaptable">
+          <h5>Adaptable</h5>
+          <p>Quickly Adjust to new tools,technologies,and environments to deliver results.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Skills Section -->
+<section class="main3 py-5" id="Skills">
+  <div class="container text-center text-white">
+    <h2 class="skills-text">What</h2>
+    <h2 class="skills-text">Skills I Have</h2>
+    <h2 class="skills-text">As a Developer </h2>
+    <div class="row mt-4 g-4">
+      <div class="col-md-4">
+        <div class="skill-box">
+          <img src="images/frontend.png" class="img-fluid" alt="Frontend Development">
+          <h5>Frontend Development</h5>
+          <p>Designing interactive visuals and user-facing features that engage visitors</p>
+          <button class="btn btn-dark btn-sm">HTML5</button>
+          <button class="btn btn-dark btn-sm">CSS3</button>
+          <button class="btn btn-dark btn-sm">JavaScript</button>
+          <button class="btn btn-dark btn-sm">React</button>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="skill-box">
+          <img src="images/back.png" class="img-fluid" alt="Backend Development">
+          <h5>Backend Development</h5>
+          <p>Building the core system and server-side functionality that drives apps.</p>
+          <button class="btn btn-dark btn-sm">Python</button>
+          <button class="btn btn-dark btn-sm">DJango</button>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="skill-box">
+          <img src="images/database.png" class="img-fluid" alt="Database">
+          <h5>Database</h5>
+          <p>Storing,Structuring and Retriving data for smooth application perfomance</p>
+          <button class="btn btn-dark btn-sm">MySQL</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Projects Section -->
+<section class="main4 py-5" id="Projects">
+  <div class="container">
+    <h1 class="text-center text-white">My Works</h1>
+    <div class="row mt-4 g-4">
+
+      <!-- Project 1 -->
+      <div class="col-md-4">
+        <div class="project-box h-100 text-white">
+            <img src="images/result.png" class="img-fluid" alt="HarmonySphere Project">
+          <h5>HarmonySphere : A Pressure Sensitive Meditation for Stress Management</h5>
+          <ol>
+            <li> A pressure sensor collects touch data from the user during meditation to detect stress-related patterns.</li>
+            <li>The data is sent to ThingSpeak, where it is stored and visualized in real time through charts.</li>
+            <li> Python and deep learning models analyze the pressure data to detect the user's stress level.</li>
+          </ol>
+          <div>
+              <button class="btn btn-dark btn-sm">Python</button>
+          <button class="btn btn-dark btn-sm">Deep Learning</button>
+          <button class="btn btn-dark btn-sm">MySQL</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="col-md-4">
+        <div class="project-box h-100 text-white">
+            <img src="images/crm.jpg" class="img-fluid" alt="CRM Project">
+            <h5>Customer Relationship Management</h5>
+          <ol>
+             <li>Designed a Scalable database schema for managing customer records and transanctions.</li>
+             <li>Used adavanced SQL queries to improve data retrival efficiency.</li>
+             <li>Generated analytical reports to support customer engagement and retention.</li>
+          </ol>
+          <div>
+                <button class="btn btn-dark btn-sm">MySQL</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="col-md-4">
+        <div class="project-box h-100 text-white">
+          <img src="images/calculator.png" class="img-fluid" alt="Calculator Project">
+          <h5>Calculator</h5>
+          <ol>
+            <li>Designed a clean and intuitive layout using HTML and CSS to ensure usability across different devices.</li>
+            <li>Used JavaScript to handle arithmetic operations (addition, subtraction, multiplication, division) with dynamic input handling.</li>
+            <li>Added button click animations and real-time display updates to provide immediate feedback to users.</li>
+            <li>Incorporated basic error handling (e.g., divide by zero prevention) to ensure reliable and accurate output.</li>
+          </ol>
+          <div>
+             <button class="btn btn-dark btn-sm">HTML</button>
+          <button class="btn btn-dark btn-sm">CSS3</button>
+          <button class="btn btn-dark btn-sm">JavaScript</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 4 -->
+      <div class="col-md-4">
+        <div class="project-box h-100 text-white">
+          <img src="images/rock-paper-scissor.png" class="img-fluid" alt="Rock Paper Scissor Game">
+          <h5>Rock Paper Scissor Game</h5>
+          <ol>
+           <li>Created the structure with buttons for Rock, Paper, and Scissors, along with sections for displaying the score and results.</li>
+           <li>Styled the buttons, layout, and result area to make the game visually appealing and responsive for different screen sizes.</li>
+           <li>Styled the buttons, layout, and result area to make the game visually appealing and responsive for different screen sizes.</li>
+          </ol>
+          <div>
+               <button class="btn btn-dark btn-sm">HTML</button>
+          <button class="btn btn-dark btn-sm">CSS3</button>
+          <button class="btn btn-dark btn-sm">JavaScript</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 5 -->
+      <div class="col-md-4">
+        <div class="project-box h-100 text-white">
+         <img src="images/youtube.png" class="img-fluid" alt="YouTube Clone">
+          <h5>Youtube Website</h5>
+          <ol>
+             <li>Built the page structure using HTML with header, video section, sidebar, and footer to mimic YouTube's layout.</li>
+             <li>Styled the layout with CSS, adding responsive design, dark mode, and spacing for a YouTube-like interface.</li>
+             <li>Implemented navigation elements like search bar, video thumbnails, and profile icons using HTML and CSS effects.</li>
+          </ol>
+          <div>
+              <button class="btn btn-dark btn-sm">HTML</button>
+              <button class="btn btn-dark btn-sm">CSS3</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 6 -->
+      <div class="col-md-4">
+        <div class="project-box h-100 text-white">
+          <img src="images/amazon.png" class="img-fluid" alt="E-commerce Website">
+          <h5>E-commerce Website</h5>
+          <ol>
+            <li>Created a responsive layout using HTML and CSS for product listings and navigation.</li>
+            <li>Implemented interactive features like "Add to Cart" and dynamic pricing using JavaScript.</li>
+            <li>Designed a clean product display system with images, prices, and filtering options.</li>
+            <li>Strengthened front-end development skills by combining HTML, CSS, and JavaScript.</li>   
+          </ol>
+          <div>
+            <button class="btn btn-dark btn-sm">HTML</button>
+            <button class="btn btn-dark btn-sm">CSS3</button>
+            <button class="btn btn-dark btn-sm">JavaScript</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section class="main5 py-5" id="Contact">
+  <div class="container">
+    <h1 class="text-center text-white">Contact Me Here!</h1>
+    <div class="row mt-4 g-4">
+      <!-- Contact Info -->
+      <div class="col-md-6">
+        <div class="contact-card mb-3">
+         <img src="images/email.svg" class="img-fluid" alt="Email Icon">
+          <p class="ms-3"><strong>Email:</strong> padmapriyacheerla@gamil.com</p>
+        </div>
+        <div class="contact-card mb-3">
+          <img src="images/phone.png" class="img-fluid" alt="Phone Icon">
+          <p class="ms-3"><strong>Phone:</strong> +91 8019800374</p>
+        </div>
+        <div class="contact-card mb-3">
+          <img src="images/location.webp" class="img-fluid" alt="Location Icon">
+          <p class="ms-3"><strong>Location:</strong> Tirupati,India</p>
+        </div>
+        <div class="contact-card">
+          <img src="images/download.png" class="img-fluid" alt="GitHub Icon">
+          <p class="ms-3"><strong>GitHub:</strong> padmapriyacheerla-git</p>
+        </div>
+      </div>
+      <!-- Contact Form -->
+      <div class="col-md-6">
+        <div class="form-card text-white">
+          <label for="name">Name</label>
+          <input type="text" id="name" class="form-control mb-2">
+          <label for="email">Email id</label>
+          <input type="email" id="email" class="form-control mb-2">
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" class="form-control mb-2">
+          <label for="message">Message</label>
+          <textarea id="message" class="form-control mb-2" rows="4"></textarea>
+          <button id="send-button">Send Message</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
